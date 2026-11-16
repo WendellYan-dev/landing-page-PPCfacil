@@ -1,0 +1,52 @@
+/* ==========================================================================
+   PPCFacil — Design tokens compartilhados
+   Usado pela Landing Page (index.html) e pelo Banner A1 (banner-a1.html),
+   garantindo a mesma identidade visual nos dois materiais.
+   Cores extraídas do logotipo oficial do PPCFacil (azul-marinho + verde).
+   ========================================================================== */
+
+/* ---------- Tipografia (arquivos locais, licença SIL OFL) ---------- */
+@font-face { font-family: 'Poppins'; src: url('../fonts/Poppins-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/Poppins-Medium.ttf') format('truetype');  font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/Poppins-Bold.ttf') format('truetype');    font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Inter';   src: url('../fonts/Inter-Regular.ttf') format('truetype');   font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Inter';   src: url('../fonts/Inter-Medium.ttf') format('truetype');    font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Inter';   src: url('../fonts/Inter-SemiBold.ttf') format('truetype');  font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Inter';   src: url('../fonts/Inter-Bold.ttf') format('truetype');      font-weight: 700; font-display: swap; }
+
+:root {
+  /* Marca */
+  --navy-900: #031a35;
+  --navy-800: #062b55;   /* azul do logotipo — cor principal */
+  --navy-700: #0b3d73;
+  --blue-600: #034ea2;   /* azul de ação do sistema */
+  --green-600: #2f7d33;  /* verde de ação (contraste AA com texto branco) */
+  --green-500: #3d9740;  /* verde do logotipo — destaque */
+  --green-100: #e8f4e8;
+
+  /* Neutros */
+  --ink: #0e1b2c;
+  --ink-muted: #4f5f73;
+  --line: #dde4ee;
+  --surface: #ffffff;
+  --surface-soft: #f4f7fb;
+  --surface-tint: #eef3fa;
+
+  /* Estados (mesmos do sistema) */
+  --ok: #2f7d33;
+  --ok-bg: #e8f4e8;
+  --warn: #9a6400;
+  --warn-bg: #fdf3dc;
+  --err: #bd1227;
+  --err-bg: #f9ecf1;
+
+  /* Tipografia */
+  --font-display: 'Poppins', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Forma */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+}

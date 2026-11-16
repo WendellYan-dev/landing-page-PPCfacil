@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PPCFacil — Gestão de Projetos Pedagógicos de Curso</title>
+  <meta name="description" content="PPCFacil: plataforma da UFS para elaborar, revisar e aprovar Projetos Pedagógicos de Curso (PPCs) em conformidade com o modelo institucional." />
+  <link rel="icon" type="image/svg+xml" href="assets/ppcfacil-logo.svg" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/landing.css" />
+</head>
+<body>
+
+  <!-- ============================ NAVEGAÇÃO ============================ -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#topo" class="nav__brand" aria-label="PPCFacil — início">
+        <img src="assets/ppcfacil-logo-horizontal.svg" alt="PPCFacil" />
+      </a>
+      <nav class="nav__links" aria-label="Seções">
+        <a href="#sobre">Sobre</a>
+        <a href="#funcionalidades">Funcionalidades</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#equipe">Equipe</a>
+      </nav>
+      <a class="btn btn--primary btn--sm" href="http://18.225.219.94/login">Acessar o sistema</a>
+    </div>
+  </header>
+
+  <main id="topo">
+
+    <!-- ============================ HERO ============================ -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Gestão de Projetos Pedagógicos de Curso · UFS</p>
+          <h1 class="hero__title">
+            Do rascunho à aprovação, tudo em um só lugar.
+          </h1>
+          <p class="hero__lead">
+            O PPCFacil transforma o modelo institucional de PPC em um passo a passo guiado
+            e coloca departamentos e DIAP no mesmo fluxo de revisão — com histórico,
+            pendências visíveis e o documento oficial gerado automaticamente.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="http://18.225.219.94/login">
+              Acessar o PPCFacil
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#funcionalidades">Ver funcionalidades</a>
+          </div>
+          <ul class="hero__facts">
+            <li><strong>10</strong> etapas guiadas</li>
+            <li><strong>3</strong> perfis de acesso</li>
+            <li><strong>1</strong> fluxo do rascunho ao PDF</li>
+          </ul>
+        </div>
+
+        <!-- Ilustração da interface (CSS puro) -->
+        <div class="mock" aria-hidden="true">
+          <div class="mock__bar"><span></span><span></span><span></span><em>PPC · Engenharia de Computação</em></div>
+          <div class="mock__body">
+            <ol class="mock__steps">
+              <li class="done">Identificação</li>
+              <li class="done">Corpo Administrativo</li>
+              <li class="done">Normas</li>
+              <li class="done">Atas</li>
+              <li class="done">Justificativa</li>
+              <li class="current">Projeto Pedagógico</li>
+              <li>Organização Curricular</li>
+              <li>Metodologia</li>
+              <li>Infraestrutura</li>
+              <li>Finalizar PPC</li>
+            </ol>
+            <div class="mock__main">
+              <p class="mock__title">Projeto Pedagógico e Perfil do Egresso</p>
+              <div class="mock__field">
+                <span>Objetivos do curso</span><b class="chip chip--ok">Aprovado</b>
+              </div>
+              <div class="mock__field mock__field--err">
+                <span>Perfil do egresso</span><b class="chip chip--err">Reprovado</b>
+                <p class="mock__comment"><strong>DIAP:</strong> incluir as competências previstas nas DCNs do curso.</p>
+              </div>
+              <div class="mock__field">
+                <span>Competências e habilidades</span><b class="chip chip--warn">Em revisão</b>
+              </div>
+              <div class="mock__progress"><i style="width:60%"></i></div>
+              <p class="mock__progress-label">6 de 10 etapas concluídas</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Elemento-assinatura: o ciclo de status do PPC -->
+      <div class="container">
+        <ol class="pipeline" aria-label="Ciclo de vida de um PPC">
+          <li>Rascunho</li>
+          <li>Revisão</li>
+          <li>Análise</li>
+          <li>Aprovado</li>
+          <li class="is-final">Finalizado</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================ SOBRE ============================ -->
+    <section id="sobre" class="section">
+      <div class="container about">
+        <div class="about__problem">
+          <p class="eyebrow">Por que isso importa</p>
+          <h2 class="section__title">O PPC define o curso. Elaborá-lo não deveria ser um labirinto.</h2>
+          <p>
+            O Projeto Pedagógico de Curso é o documento que sustenta a criação, o reconhecimento
+            e as reformas curriculares de um curso de graduação. É extenso, segue um modelo
+            institucional rigoroso e passa por várias rodadas de ajuste entre o departamento
+            e a DIAP.
+          </p>
+          <p>
+            Quando esse trabalho acontece em arquivos soltos e trocas de e-mail, versões se
+            perdem, correções se repetem e ninguém sabe exatamente o que ainda falta para aprovar.
+          </p>
+        </div>
+
+        <div class="about__goal card">
+          <p class="eyebrow eyebrow--green">Objetivo</p>
+          <p class="about__goal-text">
+            Digitalizar e padronizar a <strong>elaboração, revisão e aprovação</strong> dos PPCs
+            da UFS, conectando departamentos e DIAP em um fluxo único, rastreável e alinhado
+            ao modelo institucional e às normas vigentes.
+          </p>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="diff">
+          <div class="diff__head">
+            <p class="eyebrow eyebrow--light">Diferencial</p>
+            <h2 class="diff__title">A conformidade está dentro do processo — não no fim dele.</h2>
+          </div>
+          <div class="diff__grid">
+            <article>
+              <span class="diff__num">01</span>
+              <h3>O modelo vira passo a passo</h3>
+              <p>Cada seção do modelo institucional é uma etapa com campos próprios. Quem elabora sabe exatamente o que preencher e o que falta.</p>
+            </article>
+            <article>
+              <span class="diff__num">02</span>
+              <h3>Revisão campo a campo</h3>
+              <p>A DIAP aprova, reprova e comenta cada campo no próprio documento. As pendências aparecem marcadas na etapa certa.</p>
+            </article>
+            <article>
+              <span class="diff__num">03</span>
+              <h3>Documento oficial sem retrabalho</h3>
+              <p>Todo o histórico fica versionado, e o PPC final é gerado em PDF no formato institucional, pronto para tramitar.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ FUNCIONALIDADES ============================ -->
+    <section id="funcionalidades" class="section section--soft">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Funcionalidades</p>
+          <h2 class="section__title">Tudo o que o PPC precisa, em um só lugar.</h2>
+        </div>
+
+        <div class="features">
+          <article class="feature">
+            <svg class="feature__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg>
+            <h3>Elaboração guiada</h3>
+            <p>Assistente em 10 etapas, da Identificação à Finalização, com indicador de progresso.</p>
+          </article>
+          <article class="feature">
+            <svg class="feature__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 12l2 2 4-4"/></svg>
+            <h3>Revisão pela DIAP</h3>
+            <p>Aprovação, reprovação e comentários por campo, com pendências sinalizadas por etapa.</p>
+          </article>
+          <article class="feature">
+            <svg class="feature__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg>
+            <h3>Versionamento</h3>
+            <p>Cada rodada de ajustes gera uma nova versão do PPC, preservando o histórico completo.</p>
+          </article>
+          <article class="feature">
+            <svg class="feature__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></svg>
+            <h3>Estrutura curricular</h3>
+            <p>Componentes por período, obrigatórios e optativos, com acompanhamento de carga horária e extensão.</p>
+          </article>
+          <article class="feature">
+            <svg class="feature__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h11l-3-3M17 17H6l3 3"/></svg>
+            <h3>Anuências entre departamentos</h3>
+            <p>Solicitação, resposta e documento oficial de anuência para componentes de outros departamentos.</p>
+          </article>
+          <article class="feature">
+            <svg class="feature__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>
+            <h3>PDF no padrão institucional</h3>
+            <p>Geração automática do PPC completo, formatado conforme o modelo da universidade.</p>
+          </article>
+          <article class="feature">
+            <svg class="feature__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M9 7h6"/></svg>
+            <h3>Normas e atas</h3>
+            <p>Normas cadastradas pela DIAP e atas vinculadas ao PPC, sempre à mão durante a elaboração.</p>
+          </article>
+          <article class="feature">
+            <svg class="feature__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+            <h3>Perfis de acesso</h3>
+            <p>Administrador, Departamento e DIAP, cada um com as permissões do seu papel no processo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ COMO FUNCIONA ============================ -->
+    <section id="como-funciona" class="section">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Como funciona</p>
+          <h2 class="section__title">Cada perfil faz a sua parte. O sistema cuida do resto.</h2>
+        </div>
+        <ol class="roles">
+          <li class="role">
+            <span class="role__tag">Departamento</span>
+            <h3>Elabora</h3>
+            <p>Preenche o PPC etapa por etapa, monta a estrutura curricular, solicita anuências e envia para revisão.</p>
+          </li>
+          <li class="role">
+            <span class="role__tag">DIAP</span>
+            <h3>Revisa</h3>
+            <p>Analisa cada campo, aprova ou devolve com comentários e mantém as normas institucionais atualizadas.</p>
+          </li>
+          <li class="role">
+            <span class="role__tag">Administrador</span>
+            <h3>Gerencia</h3>
+            <p>Cadastra usuários, define perfis e mantém o corpo administrativo da instituição.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================ EQUIPE ============================ -->
+    <!-- FOTOS: ficam na pasta /fotos. Para quem ainda não tem foto (POs), salve o arquivo em /fotos
+         e descomente a tag <img> dentro de .foto; a silhueta some automaticamente. -->
+    <section id="equipe" class="section section--soft">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Equipe</p>
+          <h2 class="section__title">Quem constrói o PPCFacil</h2>
+        </div>
+
+        <div class="team-group">
+          <h3 class="team-group__title">Desenvolvedores</h3>
+          <ul class="team team--devs">
+            <li class="person"><div class="foto"><img src="fotos/igor-seara.png" alt="Igor Seara de Araujo"></div><span>Igor Seara de Araujo</span></li>
+            <li class="person"><div class="foto"><img src="fotos/davi-cunha.jpg" alt="Davi de Almeida Cunha"></div><span>Davi de Almeida Cunha</span></li>
+            <li class="person"><div class="foto"><img src="fotos/almir-nascimento.png" alt="Almir Vinícius Bispo do Nascimento"></div><span>Almir Vinícius Bispo do Nascimento</span></li>
+            <li class="person"><div class="foto"><img src="fotos/jonathan-bispo.jpg" alt="Jonathan Henrique Santos Bispo"></div><span>Jonathan Henrique Santos Bispo</span></li>
+            <li class="person"><div class="foto"><img src="fotos/wendell-silva.jpg" alt="Wendell Yan dos Santos Silva"></div><span>Wendell Yan dos Santos Silva</span></li>
+            <li class="person"><div class="foto"><img src="fotos/wagner-sobrinho.jpg" alt="Wagner Mota Sobrinho"></div><span>Wagner Mota Sobrinho</span></li>
+            <li class="person"><div class="foto"><img src="fotos/lucas-damaceno.jpg" alt="Lucas Aragão Damaceno"></div><span>Lucas Aragão Damaceno</span></li>
+          </ul>
+        </div>
+
+        <div class="team-split">
+          <div class="team-group">
+            <h3 class="team-group__title">Consultoria técnica · Professores</h3>
+            <ul class="team team--profs">
+              <li class="person"><div class="foto"><img src="fotos/debora-nascimento.jpg" alt="Profa. Debora Maria Coelho Nascimento"></div><span>Profa. Debora Maria Coelho Nascimento</span></li>
+              <li class="person"><div class="foto"><img src="fotos/rogerio-nascimento.jpg" alt="Prof. Rogério Patrício Chagas do Nascimento"></div><span>Prof. Rogério Patrício Chagas do Nascimento</span></li>
+              <li class="person"><div class="foto"><img src="fotos/adicineia-oliveira.jpg" alt="Profa. Adicinéia Aparecida de Oliveira"></div><span>Profa. Adicinéia Aparecida de Oliveira</span></li>
+              <li class="person"><div class="foto"><img src="fotos/andre-carvalho.jpg" alt="Prof. André Britto de Carvalho"></div><span>Prof. André Britto de Carvalho</span></li>
+              <li class="person"><div class="foto"><img src="fotos/rodolfo-garcia.jpg" alt="Prof. Rodolfo Botto de Barros Garcia"></div><span>Prof. Rodolfo Botto de Barros Garcia</span></li>
+            </ul>
+          </div>
+
+          <div class="team-group">
+            <h3 class="team-group__title">Especialistas do domínio · <span class="nocaps">POs</span></h3>
+            <ul class="team team--pos">
+              <li class="person"><div class="foto"><img src="fotos/ann-guarany.jpg" alt="Ann Letícia Aragão Guarany"></div><span>Ann Letícia Aragão Guarany</span></li>
+              <li class="person"><div class="foto"><img src="fotos/fabio-santos.jpg" alt="Prof. Fábio dos Santos"></div><span>Prof. Fábio dos Santos</span></li>
+              <li class="person"><div class="foto foto--inst"><img src="fotos/diap.png" alt="DIAP/CADP/PROGRAD/UFS"></div><span>DIAP</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ CTA FINAL ============================ -->
+    <section class="cta">
+      <div class="container cta__inner">
+        <h2>Veja o PPCFacil funcionando.</h2>
+        <a class="btn btn--primary" href="http://18.225.219.94/login">
+          Acessar o sistema
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================ RODAPÉ ============================ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/ppcfacil-logo.svg" alt="PPCFacil" class="footer__logo" />
+        <p>Plataforma de gestão e validação de conformidade de Projetos Pedagógicos de Curso.</p>
+      </div>
+      <div class="footer__contact">
+        <h3>Contato</h3>
+        <a href="mailto:ppcfacil@dcomp.ufs.br">ppcfacil@dcomp.ufs.br</a>
+        <a href="http://18.225.219.94/login">Acesso ao sistema</a>
+      </div>
+      <div class="footer__inst">
+        <h3>Realização</h3>
+        <div class="footer__logos">
+          <img src="assets/ufs-logo-horizontal.png" alt="Universidade Federal de Sergipe" class="logo-ufs" />
+          <img src="assets/dcomp-logo.png" alt="Departamento de Computação / UFS" class="logo-dcomp" />
+        </div>
+      </div>
+    </div>
+    <div class="container footer__legal">
+      <p>Projeto acadêmico desenvolvido no Departamento de Computação da Universidade Federal de Sergipe · 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>
